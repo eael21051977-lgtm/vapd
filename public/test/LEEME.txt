@@ -1,0 +1,16 @@
+Coloca aquí tus 5 imágenes con estos nombres exactos:
+
+  escenario-01.jpg
+  escenario-02.jpg
+  escenario-03.jpg
+  escenario-04.jpg
+  escenario-05.jpg
+
+Si tus archivos tienen otra extensión (.png, .webp, etc.), no los renombres:
+en su lugar, abre lib/testData.ts y cambia el campo "image" de la fase
+correspondiente para que apunte a la extensión real, por ejemplo:
+
+  image: "/test/escenario-01.png"
+
+Mientras un archivo no exista, la interfaz muestra automáticamente un
+marcador "IMAGEN NO CARGADA" en su lugar, sin romper la aplicación.
