@@ -1,7 +1,7 @@
 "use client";
 
 import styles from "../app/test/test.module.css";
-import type { TestOption as TestOptionType } from "../../lib/testData";
+import type { TestOption as TestOptionType } from "../lib/testData"
 
 interface TestOptionProps {
   option: TestOptionType;
